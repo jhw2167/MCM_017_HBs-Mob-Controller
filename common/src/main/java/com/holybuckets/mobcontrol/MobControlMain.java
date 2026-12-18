@@ -4,6 +4,7 @@ package com.holybuckets.mobcontrol;
 import com.holybuckets.foundation.event.EventRegistrar;
 import com.holybuckets.mobcontrol.config.MobControlConfig;
 import com.holybuckets.mobcontrol.config.ModConfig;
+import com.holybuckets.mobcontrol.core.MobManager;
 import net.blay09.mods.balm.api.Balm;
 import net.blay09.mods.balm.api.event.EventPriority;
 import net.blay09.mods.balm.api.event.server.ServerStartingEvent;
@@ -39,6 +40,7 @@ public class MobControlMain {
         //Events
         EventRegistrar registrar = EventRegistrar.getInstance();
         ModConfig.init(registrar);
+        MobManager.init(registrar);
 
 
         //register local events

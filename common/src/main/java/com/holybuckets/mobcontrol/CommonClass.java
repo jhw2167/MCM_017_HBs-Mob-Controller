@@ -1,11 +1,8 @@
 package com.holybuckets.mobcontrol;
 
 import com.holybuckets.foundation.event.BalmEventRegister;
-import com.holybuckets.mobcontrol.block.ModBlocks;
 import com.holybuckets.mobcontrol.config.MobControlConfig;
-import com.holybuckets.mobcontrol.block.be.ModBlockEntities;
 import com.holybuckets.mobcontrol.item.ModItems;
-import com.holybuckets.mobcontrol.menu.ModMenus;
 import com.holybuckets.mobcontrol.platform.Services;
 import net.blay09.mods.balm.api.Balm;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -35,10 +32,7 @@ public class CommonClass {
         MobControlMain.INSTANCE = new MobControlMain();
         BalmEventRegister.registerEvents();
         BalmEventRegister.registerCommands();
-        ModBlocks.initialize(Balm.getBlocks());
-        ModBlockEntities.initialize(Balm.getBlockEntities());
         ModItems.initialize(Balm.getItems());
-        ModMenus.initialize(Balm.getMenus());
         
         isInitialized = true;
     }

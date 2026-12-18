@@ -2,7 +2,7 @@
 
 My own personal Mob Spawning Controller Mod despite the existence of the Popular InControl mod.
 
-I want a bid finer control of mob spawning:
+I want a bit finer control of mob spawning:
 
 - Changing the rate of spawns generally
 - Changing the rate of spawns in different biomes
